@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #020617;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  color: #38bdf8;
+}
+
+header a {
+  color: #e5e7eb;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 520px;
+}
+
+.hero-text span {
+  color: #38bdf8;
+}
+
+.hero-img img {
+  width: 240px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+}
+
+/* Sections */
+section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* Grid & Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.grid div,
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Footer */
+footer {
+  background: #020617;
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+  .hero-img {
+    margin-top: 30px;
+  }
+}
+/* Navigation Buttons */
+nav {
+  display: flex;
+}
+
+nav a {
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #38bdf8;
+  color: #020617;
+}
+
+/* Mobile Menu Button */
+.menu-btn {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #020617;
+    flex-direction: column;
+    width: 100%;
+    display: none;
+    text-align: center;
+  }
+
+  nav a {
+    padding: 15px;
+    border-bottom: 1px solid #1e293b;
+    font-size: 18px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+}
